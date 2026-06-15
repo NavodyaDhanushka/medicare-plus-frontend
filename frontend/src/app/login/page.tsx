@@ -86,7 +86,7 @@ export default function LoginPage() {
 
       <div className="mt-6 rounded-xl bg-teal-soft p-4 text-xs text-teal-dark">
         <p className="font-semibold">Demo logins (password: password123)</p>
-        <p className="mt-1">admin@medicare.test · doctor@medicare.test · patient@medicare.test</p>
+        <p className="mt-1">admin@medicareplus.com · doctor@medicareplus.com · patient@medicareplus.com</p>
       </div>
     </div>
   );
